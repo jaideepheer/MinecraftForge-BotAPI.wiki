@@ -31,3 +31,5 @@ The basic layout of a bot is as follows :-
 </table>
  
 Note that the [**Bot**](../blob/master/src/main/java/mod/jd/botapi/Bot/Bot.java) maintains a separate **thread** to follow the **Algorithm** given to it.
+
+> # To Be Continued...
