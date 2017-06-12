@@ -15,7 +15,7 @@ The basic layout of a bot is as follows :-
 
 * The **Entity** to be controlled is **binded** to a **Body** which provides basic functions like movement/look functions.
 
-* The **Body** is then passed to a **Bot** which manages the **Actions** and **Responsibilities** gives to it.
+* The **Body** is then passed to a **Bot** which manages the **Actions** and **Responsibilities** given to it.
 </tr>
 </table>
  
