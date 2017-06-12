@@ -19,4 +19,4 @@ The basic layout of a bot is as follows :-
 </tr>
 </table>
  
-Note that the **Bot** maintains two separate **threads** to manage the actions and responsibilities.
+Note that the **Bot** maintains a separate **thread** to manage the actions and responsibilities given to it.
