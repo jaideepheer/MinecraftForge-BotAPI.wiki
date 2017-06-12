@@ -13,9 +13,20 @@ The basic layout of a bot is as follows :-
 </td>
 <td>
 
-* The **Entity** to be controlled is **binded** to a **Body** which provides basic functions like movement/look functions.
+***
 
-* The **Body** is then passed to a **Bot** which manages the **Actions** and **Responsibilities** given to it.
+* The **Entity** to be controlled is **binded** to a **Body** which provides basic functions like movement/look functions.
+> * The binding **Body** executes its **update()** functions on the **Game's Thread**.
+
+***
+
+* The **Body** is then passed to a **Bot** which manages the **Body** according to the **Algorithm** given to it.
+
+> * The **Bot** however runs its **update()** function on a separate **thread** synchronized with the **Game's tick events**.
+> * The **Bot's update()** function is responsible to provide tick updates to its **Algorithm**.
+***
+
+
 </tr>
 </table>
  
