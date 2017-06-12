@@ -1,4 +1,3 @@
-# Bot API
 
 
 Welcome to the **BotAPI** wiki!
