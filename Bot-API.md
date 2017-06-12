@@ -22,8 +22,8 @@ The basic layout of a bot is as follows :-
 
 * The [**Body**](../blob/master/src/main/java/mod/jd/botapi/Bot/Body/Body.java) is then passed to a [**Bot**](../blob/master/src/main/java/mod/jd/botapi/Bot/Bot.java) which manages the [**Body**](../blob/master/src/main/java/mod/jd/botapi/Bot/Body/Body.java) according to the **Algorithm** given to it.
 
-> * The [**Bot's**](../blob/master/src/main/java/mod/jd/botapi/Bot/Bot.java) **update()** function runs on a separate **thread** synchronized with the **Game's tick events**.
-> * The [**Bot's**](../blob/master/src/main/java/mod/jd/botapi/Bot/Bot.java) **update()** function provides tick updates to its **Algorithm**.
+> * The [**Bot's**](../blob/master/src/main/java/mod/jd/botapi/Bot/Bot.java) **onTick()** function runs on a separate **thread** synchronized with the **Game's tick events**.
+> * The [**Bot's**](../blob/master/src/main/java/mod/jd/botapi/Bot/Bot.java) **onTick()** function provides tick updates to its **Algorithm**.
 ***
 
 
