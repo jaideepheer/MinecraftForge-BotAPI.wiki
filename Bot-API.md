@@ -1,5 +1,5 @@
 
-
+![Logo](https://github.com/eileen12/MinecraftForge-BotAPI/raw/master/Wiki/images/Bot%20API%20Logo.png)
 ### Welcome to the **BotAPI** wiki!
 
 This page tells you about the mod BotAPI and gives you a hint on how to get started.
