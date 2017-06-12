@@ -15,12 +15,12 @@ The basic layout of a bot is as follows :-
 
 ***
 
-* The **Entity** to be controlled is **binded** to a **Body** which provides basic functions like movement/look functions.
+* The **Entity** to be controlled is **binded** to a [**Body**](../blob/master/src/main/java/mod/jd/botapi/Bot/Body/Body.java) which provides basic functions like movement/look functions.
 > * The [**Body**](../blob/master/src/main/java/mod/jd/botapi/Bot/Body/Body.java) executes its **update()** functions on the **Game's Events**.
 
 ***
 
-* The **Body** is then passed to a **Bot** which manages the **Body** according to the **Algorithm** given to it.
+* The [**Body**](../blob/master/src/main/java/mod/jd/botapi/Bot/Body/Body.java) is then passed to a **Bot** which manages the [**Body**](../blob/master/src/main/java/mod/jd/botapi/Bot/Body/Body.java) according to the **Algorithm** given to it.
 
 > * The **Bot's update()** function runs on a separate **thread** synchronized with the **Game's tick events**.
 > * The **Bot's update()** function provides tick updates to its **Algorithm**.
