@@ -16,7 +16,7 @@ The basic layout of a bot is as follows :-
 ***
 
 * The **Entity** to be controlled is **binded** to a **Body** which provides basic functions like movement/look functions.
-> * The binding **Body** executes its **update()** functions on the **Game's Thread**.
+> * The **Body** executes its **update()** functions on the **Game's Thread**.
 
 ***
 
