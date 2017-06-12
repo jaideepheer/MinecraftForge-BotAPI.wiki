@@ -1,6 +1,6 @@
 
 
-Welcome to the **BotAPI** wiki!
+### Welcome to the **BotAPI** wiki!
 
 *This page tells you about the mod BotAPI and gives you a hint on how to get started.*
 
