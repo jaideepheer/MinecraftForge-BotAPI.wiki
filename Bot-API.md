@@ -22,8 +22,8 @@ The basic layout of a bot is as follows :-
 
 * The **Body** is then passed to a **Bot** which manages the **Body** according to the **Algorithm** given to it.
 
-> * The **Bot** however runs its **update()** function on a separate **thread** synchronized with the **Game's tick events**.
-> * The **Bot's update()** function is responsible to provide tick updates to its **Algorithm**.
+> * The **Bot's update()** function runs on a separate **thread** synchronized with the **Game's tick events**.
+> * The **Bot's update()** function provides tick updates to its **Algorithm**.
 ***
 
 
