@@ -9,7 +9,7 @@ The basic layout of a bot is as follows :-
 <blockquote><table>
 <tr>
 <td>
-<img src="https://github.com/eileen12/MinecraftForge-BotAPI/raw/master/Wiki/images/Basic%20Layout.png" width=1200 /><br />
+<img src="https://github.com/eileen12/MinecraftForge-BotAPI/raw/master/Wiki/images/Basic%20Layout.png" width=1000 /><br />
 </td>
 <td>
 
