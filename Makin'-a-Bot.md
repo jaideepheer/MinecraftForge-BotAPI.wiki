@@ -21,7 +21,7 @@ After creating the **Body** above (as `body`), the **Bot** can be instantiated a
 
     Bot bot = new Bot(body);
 
-![Bot Kill Warning](../raw/master/Wiki/images/Banner%20kill%20note%20white.png)
+`![Bot Kill Warning](../raw/master/Wiki/images/Banner%20kill%20note%20white.png)`
 
 
 ## Creating the Bot directly(letting it find a Body automatically)
