@@ -20,15 +20,9 @@ The **Body** compatible with the `EntityPlayerSP` in this case is the `mod.jd.bo
 After creating the **Body** above (as `body`), the **Bot** can be instantiated as such
 
     Bot bot = new Bot(body);
-
-     
-  
-
+<br /><br /><br />
 ![Bot Kill Warning](../raw/master/Wiki/images/Banner%20kill%20note%20white.png)
-    
-    
-
-
+<br /><br /><br />
 
 ## Creating the Bot directly(letting it find a Body automatically)
 Assuming, for this example, that we have a reference to the `EntityPlayerSP` object, i.e. the Player object controlled by the user, as `player`.
