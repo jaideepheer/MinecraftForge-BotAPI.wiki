@@ -23,7 +23,7 @@ After creating the **Body** above (as `body`), the **Bot** can be instantiated a
 
 ***
 
-> ### **`NOTE : All Bots must be killed by the kill() method after use, to stop the Bot's thread and unregister it from the EventBus.`**
+> #### **NOTE : All Bots must be killed by the kill() method after use, to stop the Bot's thread and unregister it from the EventBus.**
 > This is done as such
 > 
 >     bot.kill();
