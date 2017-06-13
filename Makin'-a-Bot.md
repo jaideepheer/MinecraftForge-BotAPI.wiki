@@ -21,9 +21,21 @@ After creating the **Body** above (as `body`), the **Bot** can be instantiated a
 
     Bot bot = new Bot(body);
 
+***
+
+> ### **`NOTE : All Bots must be killed by the kill() method after use, to stop the Bot's thread and unregister it from the EventBus.`**
+> This is done as such
+> 
+>     bot.kill();
+> If the bot is not killed, it will **keep executing** and thus consume CPU time.
+
+***
+
 ## Creating the Bot directly(letting it find a Body automatically)
 Assuming, for this example, that we have a reference to the `EntityPlayerSP` object, i.e. the Player object controlled by the user, as `player`.
 
 The **Bot** can be instantiated directly with the entity instance(here `player`) as such
 
     Bot bot = Bot.getInstanceFromFactory(player);
+
+***
