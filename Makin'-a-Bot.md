@@ -22,13 +22,7 @@ After creating the **Body** above (as `body`), the **Bot** can be instantiated a
     Bot bot = new Bot(body);
 
 ***
-<img src="../raw/master/Wiki/images/Banner%20kill%20note.png" />
-> #### **NOTE : All Bots must be killed by the kill() method after use, to stop the Bot's thread and unregister it from the EventBus.**
-> This is done as such
-> 
->     bot.kill();
-> If the bot is not killed, it will **keep executing** and thus consume CPU time.
-
+![Bot Kill Warning](../raw/master/Wiki/images/Banner%20kill%20note.png)
 ***
 
 ## Creating the Bot directly(letting it find a Body automatically)
