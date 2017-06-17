@@ -21,7 +21,8 @@ After creating the **Body** above (as `body`), the **Bot** can be instantiated a
 
     Bot bot = new Bot(body,"Player Bot");
 
-Here the String "Player Bot" is the name we give to the Bot. Every Bot must have a name.
+> Here the String **"Player Bot"** is the **name** we give to the **Bot**. Every Bot must have a name.
+
 <table border="3">
 <tr>
 <td><img src="../raw/master/Wiki/images/Banner%20kill%20note%20white.png" alt="Bot Kill Warning" /></td>
@@ -35,6 +36,6 @@ The **Bot** can be instantiated directly with the entity instance(here `player`)
 
     Bot bot = Bot.getInstanceFromFactory(player,"Player Bot");
 
-Here the String "Player Bot" is the name we give to the Bot. Every Bot must have a name.
+> Here the String **"Player Bot"** is the **name** we give to the **Bot**. Every Bot must have a name.
 
 ***
