@@ -19,7 +19,9 @@ The **Body** compatible with the `EntityPlayerSP` in this case is the `mod.jd.bo
 #### Creating the Bot
 After creating the **Body** above (as `body`), the **Bot** can be instantiated as such
 
-    Bot bot = new Bot(body);
+    Bot bot = new Bot(body,"Player Bot");
+
+Here the String "Player Bot" is the name we give to the Bot. Every Bot must have a name.
 <table border="3">
 <tr>
 <td><img src="../raw/master/Wiki/images/Banner%20kill%20note%20white.png" alt="Bot Kill Warning" /></td>
@@ -31,6 +33,8 @@ Assuming, for this example, that we have a reference to the `EntityPlayerSP` obj
 
 The **Bot** can be instantiated directly with the entity instance(here `player`) as such
 
-    Bot bot = Bot.getInstanceFromFactory(player);
+    Bot bot = Bot.getInstanceFromFactory(player,"Player Bot");
+
+Here the String "Player Bot" is the name we give to the Bot. Every Bot must have a name.
 
 ***
